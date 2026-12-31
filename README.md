@@ -42,6 +42,11 @@ Screens show sample data against a test backend, with a blank camera feed.
 
 Flutter, Supabase, face-api.js. Web build deployed on Vercel.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source
 
 The source code is private.
